@@ -4,4 +4,4 @@
 
 ## Linux
 
-* [KDevelop](../KDevelop)
+* [KDevelop](KDevelop)
