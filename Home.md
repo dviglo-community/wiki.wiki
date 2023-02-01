@@ -2,6 +2,3 @@
 
 * Справка по синтаксису [Markdown](https://docs.github.com/ru/get-started/writing-on-github)
 
-## Linux
-
-* [KDevelop](KDevelop)
