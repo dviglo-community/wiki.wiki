@@ -34,7 +34,7 @@ git clone https://github.com/dviglo/dviglo repo
 
 Жмём `ОК`
 
-4. Ждём, как CMake сгенерирует проекты и убеждаемся, что при этом не возникло ошибок: 
+4. Ждём, как CMake сгенерирует проекты, и убеждаемся, что при этом не возникло ошибок: 
 
 ![kdevelop_generated_projects](https://user-images.githubusercontent.com/13021826/215966612-cc6ce8f5-f5de-4cc1-bf79-12d8b495127e.png)
 
